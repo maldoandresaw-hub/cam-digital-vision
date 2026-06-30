@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAM Digital Vision</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0b0f19;
+      color: white;
+    }
+
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b0f19;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00c3ff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 8%;
+      gap: 40px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #ff8a00;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #cbd5e1;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: linear-gradient(90deg, #00c3ff, #ff8a00);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .hero-card {
+      background: #111827;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 0 30px rgba(0, 195, 255, 0.25);
+      text-align: center;
+    }
+
+    .hero-card img {
+      max-width: 320px;
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 40px;
+      margin-bottom: 50px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .service {
+      background: #111827;
+      padding: 30px;
+      border-radius: 20px;
+      border: 1px solid #1f2937;
+      transition: 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-8px);
+      border-color: #00c3ff;
+    }
+
+    .service h3 {
+      margin-bottom: 15px;
+      color: #00c3ff;
+    }
+
+    .service p {
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .about {
+      background: #111827;
+      border-radius: 30px;
+      padding: 50px;
+      text-align: center;
+    }
+
+    .about p {
+      color: #cbd5e1;
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #cbd5e1;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #05070d;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 10px;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">CAM Digital Vision</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <h1>No solo abras un negocio. <span>Crea un imperio.</span></h1>
+      <p>
+        Diseñamos páginas web, manejamos redes sociales, creamos contenido en video
+        y llevamos tu marca al siguiente nivel.
+      </p>
+      <a href="#contacto" class="btn">Impulsa tu marca hoy</a>
+    </div>
+
+    <div class="hero-card">
+      <img src="logo.png" alt="CAM Digital Vision Logo">
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2 class="section-title">Nuestros Servicios</h2>
+
+    <div class="services">
+      <div class="service">
+        <h3>Diseño Web</h3>
+        <p>Páginas modernas, rápidas y adaptadas a celulares.</p>
+      </div>
+
+      <div class="service">
+        <h3>Redes Sociales</h3>
+        <p>Gestión de contenido para Instagram, Facebook y TikTok.</p>
+      </div>
+
+      <div class="service">
+        <h3>Video Content</h3>
+        <p>Creación de videos profesionales para promocionar tu negocio.</p>
+      </div>
+
+      <div class="service">
+        <h3>Branding</h3>
+        <p>Logos, diseños, camisetas, tarjetas y material publicitario.</p>
+      </div>
+
+      <div class="service">
+        <h3>Google Visibility</h3>
+        <p>Mejoramos tu presencia en Google para atraer más clientes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <div class="about">
+      <h2 class="section-title">Sobre Nosotros</h2>
+      <p>
+        En CAM Digital Vision ayudamos a emprendedores y negocios a crecer en el mundo digital.
+        Nuestro objetivo es que tu marca se vea profesional, moderna y lista para competir.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <h2 class="section-title">Contáctanos</h2>
+    <p>¿Listo para llevar tu negocio al siguiente nivel?</p>
+    <a href="https://wa.me/10000000000" class="btn">Escríbenos por WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2026 CAM Digital Vision. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
